@@ -13,8 +13,8 @@
   <a href="https://oliveira028.github.io">
     <img src="https://img.shields.io/badge/Portfolio-oliveira028.github.io-718FE9?style=for-the-badge" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-paulo-paiva-6941242a9/">
-    <img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Paulo-4169E1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/oliveira028/">
+    <img src="https://img.shields.io/badge/LinkedIn-oliveira028-4169E1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:contato@olivex.net.br">
     <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-718FE9?style=for-the-badge" alt="Olivex Contact" />

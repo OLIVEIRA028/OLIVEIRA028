@@ -10,11 +10,11 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=OLIVEIRA028&label=Profile%20Views&color=4169E1&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/OLIVEIRA028?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Cloud%20Architecture-718FE9?style=for-the-badge" alt="Focus" />
+  <a href="https://oliveiraudf.me">
+    <img src="https://img.shields.io/badge/Portfolio-oliveiraudf.me-718FE9?style=for-the-badge" alt="Portfolio" />
   </a>
-  <a href="https://github.com/OLIVEIRA028">
-    <img src="https://img.shields.io/badge/GitHub-OLIVEIRA028-4169E1?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <a href="mailto:contato@olivex.net.br">
+    <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-4169E1?style=for-the-badge" alt="Olivex Contact" />
   </a>
 </p>
 
@@ -22,18 +22,18 @@
 
 ## About
 
-I'm **João Paulo De Oliveira (Oliveira)**, a **Full-Stack Developer**, **Software Architect**, and **Cloud Architect** based in Brazil.
+I'm **João Paulo De Oliveira (Oliveira)**, a **Full-Stack Developer**, **Software Architect**, **Cloud Architect**, and **Founder of Olivex**, based in Brazil.
 
-I design and build end-to-end systems — from web and mobile interfaces to distributed backends, data pipelines, and cloud infrastructure.
+I design and build end-to-end systems — from web, mobile, and native desktop applications to modular ERPs, healthcare RPA platforms, and resilient cloud infrastructure.
 
 <details>
 <summary><b>Architecture & Engineering Focus</b></summary>
 <br>
 
-- **Software Architecture:** Clean Architecture, Domain-Driven Design (DDD), Hexagonal Architecture, Event-Driven Systems, and SOLID principles.
-- **Cloud & Infrastructure:** Multi-cloud architecture (AWS, GCP, Azure), containerization with Docker & Kubernetes, CI/CD pipelines, and Infrastructure as Code with Terraform.
-- **APIs & Data:** REST/GraphQL services, caching strategies with Redis, and relational/NoSQL modeling with PostgreSQL and MongoDB.
-- **Foundations:** Data structures, algorithms, memory management, and modular system design.
+- **Software Architecture:** Clean Architecture, Domain-Driven Design (DDD), Modular Monoliths, Hexagonal Architecture, and SOLID principles.
+- **Enterprise Products (Olivex):** Production systems for **Matsuflora** (Java 21 / Spring Boot 3.3 modular ERP, React 19 + TypeScript web, Keycloak SSO, Docker) and **Fisiocentro** (React Native / Expo mobile platform, Python RPA automation suite, PostgreSQL & S3).
+- **Observability & Native Tooling:** Native macOS & iOS operational command center (**Olivex Desk**) with real-time SLA management and server telemetry.
+- **Cloud & Infrastructure:** Multi-cloud architecture (AWS, GCP, Azure), Docker, Kubernetes, Terraform, CI/CD, and NGINX.
 
 </details>
 

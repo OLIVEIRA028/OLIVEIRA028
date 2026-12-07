@@ -1,136 +1,108 @@
-<!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=220&section=header&text=Oliveira&fontSize=52&fontColor=c0caf5&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Software%20Architect%20%E2%80%A2%20Cloud%20Architect&descAlignY=62&descAlign=50&descSize=16" width="100%" alt="Oliveira Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4169E1,35:718FE9,70:A0B4F0,100:D0DAF8&height=210&section=header&text=Jo%C3%A3o%20Paulo%20De%20Oliveira%20(Oliveira)&fontSize=32&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Software%20Architect%20%E2%80%A2%20Cloud%20Architect&descAlignY=60&descAlign=50&descSize=15" width="100%" alt="João Paulo De Oliveira (Oliveira)" />
 </p>
 
-<!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/OLIVEIRA028">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&width=720&lines=Hi%2C+I'm+Jo%C3%A3o+Paulo+(Oliveira)+%F0%9F%91%8B;Full-Stack+Developer+%7C+Software+%26+Cloud+Architect;Designing+Scalable+Systems%2C+APIs+%26+Cloud+Infrastructure;Clean+Architecture+%E2%80%A2+Microservices+%E2%80%A2+DevOps+%26+AI+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=718FE9&center=true&vCenter=true&multiline=false&width=720&lines=Jo%C3%A3o+Paulo+De+Oliveira+(Oliveira);Full-Stack+Developer+%7C+Software+%26+Cloud+Architect;Scalable+APIs%2C+Distributed+Systems+%26+Cloud+Infrastructure;Clean+Architecture+%E2%80%A2+DevOps+%E2%80%A2+Automation" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Badges & Profile Views -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=OLIVEIRA028&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=OLIVEIRA028&label=Profile%20Views&color=4169E1&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/OLIVEIRA028?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Cloud%20Architecture-bb9af7?style=for-the-badge&logo=icloud&logoColor=white" alt="Focus" />
+    <img src="https://img.shields.io/badge/Focus-Full--Stack%20%26%20Cloud%20Architecture-718FE9?style=for-the-badge" alt="Focus" />
   </a>
   <a href="https://github.com/OLIVEIRA028">
-    <img src="https://img.shields.io/badge/GitHub-OLIVEIRA028-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-OLIVEIRA028-4169E1?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-```yaml
-name: João Paulo (Oliveira)
-role: Full-Stack Developer | Software Architect | Cloud Architect
-location: Brazil 🇧🇷
-focus:
-  - End-to-end web & mobile applications (TypeScript, React, Next.js, Node.js, Python)
-  - Distributed systems, Clean Architecture, DDD & microservices
-  - Multi-cloud infrastructure, containers, CI/CD & Infrastructure as Code (AWS, GCP, Azure)
-  - Intelligent automation, data pipelines & algorithmic problem solving
-```
+I'm **João Paulo De Oliveira (Oliveira)**, a **Full-Stack Developer**, **Software Architect**, and **Cloud Architect** based in Brazil.
 
-I design and build **resilient, scalable, and maintainable software systems** — from intuitive user interfaces and cross-platform mobile apps to high-throughput backend services and automated cloud infrastructure.
+I design and build end-to-end systems — from web and mobile interfaces to distributed backends, data pipelines, and cloud infrastructure.
 
 <details>
-<summary>🏛️ <b>Architecture & Engineering Principles (click to expand)</b></summary>
+<summary><b>Architecture & Engineering Focus</b></summary>
 <br>
 
 - **Software Architecture:** Clean Architecture, Domain-Driven Design (DDD), Hexagonal Architecture, Event-Driven Systems, and SOLID principles.
-- **Cloud & Reliability:** High availability, fault tolerance, observability, automated CI/CD pipelines, and Infrastructure as Code (Terraform / Docker / Kubernetes).
-- **API & Data Design:** RESTful & GraphQL APIs, caching strategies (Redis), relational & NoSQL data modeling (PostgreSQL, MongoDB).
-- **Performance & Algorithms:** Strong foundation in data structures, memory management, search/sorting algorithms, and modular code organization.
+- **Cloud & Infrastructure:** Multi-cloud architecture (AWS, GCP, Azure), containerization with Docker & Kubernetes, CI/CD pipelines, and Infrastructure as Code with Terraform.
+- **APIs & Data:** REST/GraphQL services, caching strategies with Redis, and relational/NoSQL modeling with PostgreSQL and MongoDB.
+- **Foundations:** Data structures, algorithms, memory management, and modular system design.
 
 </details>
 
 <details>
-<summary>🚀 <b>Featured Public Repositories (click to expand)</b></summary>
+<summary><b>Selected Public Repositories</b></summary>
 <br>
 
 | Repository | Description | Stack |
 | :--- | :--- | :--- |
-| [**Sistema-de-Busca-para-Bibliotecas-Digitais**](https://github.com/OLIVEIRA028/Sistema-de-Busca-para-Bibliotecas-Digitais) | Modular search engine for digital libraries and academic repositories using linear search and Quick Sort. | `Python` |
-| [**EstruturasDeDados**](https://github.com/OLIVEIRA028/EstruturasDeDados) | Practical implementations of linked lists, ordered lists, stacks, queues, memory allocation, and real-world algorithmic problems. | `Python` |
+| [**Sistema-de-Busca-para-Bibliotecas-Digitais**](https://github.com/OLIVEIRA028/Sistema-de-Busca-para-Bibliotecas-Digitais) | Modular search system for digital libraries and academic repositories using linear search and Quick Sort. | `Python` |
+| [**EstruturasDeDados**](https://github.com/OLIVEIRA028/EstruturasDeDados) | Implementations of linked lists, ordered lists, stacks, queues, memory allocation, and algorithmic problem solving. | `Python` |
 
 </details>
 
 ---
 
-## 🛠️ Tech Stack & Ecosystem
+## Tech Stack
 
-### 💻 Languages
-<p align="center">
+**Languages**
+<p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,c,html,css&theme=dark" alt="Languages" />
   </a>
 </p>
 
-### 🎨 Frontend & Mobile
-<p align="center">
+**Frontend & Mobile**
+<p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter&theme=dark" alt="Frontend & Mobile" />
   </a>
-  <br/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
-### ⚙️ Backend, APIs & Automation
-<p align="center">
+**Backend & APIs**
+<p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi,django,spring,dotnet&theme=dark" alt="Backend" />
   </a>
 </p>
 
-### ☁️ Cloud, DevOps & Infrastructure as Code
-<p align="center">
+**Cloud, DevOps & Infrastructure**
+<p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,githubactions,linux,nginx&theme=dark" alt="Cloud & DevOps" />
   </a>
 </p>
 
-### 🗄️ Databases & Caching
-<p align="center">
+**Databases & Tools**
+<p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" alt="Databases" />
-  </a>
-</p>
-
-### 🧰 Developer Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Tools" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,git,github,vscode,postman&theme=dark" alt="Databases & Tools" />
   </a>
 </p>
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Stats
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=OLIVEIRA028&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Oliveira's GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=OLIVEIRA028&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=OLIVEIRA028&show_icons=true&title_color=718FE9&icon_color=4169E1&text_color=D0DAF8&bg_color=0d1117&hide_border=true&include_all_commits=true&count_private=true" alt="Oliveira's GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=OLIVEIRA028&layout=compact&langs_count=8&title_color=718FE9&text_color=D0DAF8&bg_color=0d1117&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=OLIVEIRA028&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OLIVEIRA028&theme=tokyonight" alt="GitHub Profile Summary" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=OLIVEIRA028&background=0D1117&ring=4169E1&fire=718FE9&currStreakLabel=A0B4F0&sideLabels=D0DAF8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A0B4F0&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-## 🐍 Contribution Graph
+## Contributions
 
 <p align="center">
   <picture>
@@ -140,9 +112,6 @@ I design and build **resilient, scalable, and maintainable software systems** �
   </picture>
 </p>
 
----
-
-<!-- Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:414868,100:1a1b27&height=120&section=footer&text=Thanks%20for%20visiting!%20Let's%20build%20something%20great.&fontSize=18&fontColor=c0caf5&fontAlignY=70" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D0DAF8,35:A0B4F0,70:718FE9,100:4169E1&height=110&section=footer" width="100%" alt="Footer Banner" />
 </p>

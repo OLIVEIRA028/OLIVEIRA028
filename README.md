@@ -10,8 +10,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=OLIVEIRA028&label=Profile%20Views&color=4169E1&style=for-the-badge" alt="Profile Views" />
-  <a href="https://oliveiraudf.me">
-    <img src="https://img.shields.io/badge/Portfolio-oliveiraudf.me-718FE9?style=for-the-badge" alt="Portfolio" />
+  <a href="https://oliveira028.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-oliveira028.github.io-718FE9?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="mailto:contato@olivex.net.br">
     <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-4169E1?style=for-the-badge" alt="Olivex Contact" />

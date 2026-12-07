@@ -16,8 +16,11 @@
   <a href="https://www.linkedin.com/in/oliveira028/">
     <img src="https://img.shields.io/badge/LinkedIn-oliveira028-4169E1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://lattes.cnpq.br/7461215439014351">
+    <img src="https://img.shields.io/badge/Lattes-CV-718FE9?style=for-the-badge" alt="Currículo Lattes" />
+  </a>
   <a href="mailto:contato@olivex.net.br">
-    <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-718FE9?style=for-the-badge" alt="Olivex Contact" />
+    <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-4169E1?style=for-the-badge" alt="Olivex Contact" />
   </a>
 </p>
 
@@ -61,9 +64,21 @@ I design and build end-to-end systems — from web, mobile, and native desktop a
 
 **Olivex** is the software engineering company I founded to build mission-critical systems for healthcare, clinical operations, and enterprise commerce.
 
-- **Matsuflora ERP:** Modular monolith ERP (`Java 21`, `Spring Boot 3.3`, `React 19`, `TypeScript`, `Keycloak`, `Docker`) with isolated Catalog, Receiving, and Sales domains plus desktop POS integration.
-- **Fisiocentro Ecosystem:** Cross-platform clinical mobile platform (`React Native`, `Expo`, `TypeScript`) integrated with a Python RPA suite for healthcare authorizations, document dispatch, and billing workflows.
-- **Olivex Desk & Telemetry:** Native `macOS` and `iOS` operational command center (`SwiftUI`, `AppKit`, `Swift Charts`) for real-time SLA incident management and server/database observability.
+- **Matsuflora ERP:** Modular monolith ERP (`Java 21`, `Spring Boot 3.3`, `React 19`, `TypeScript`, `Keycloak`, `Docker`) with isolated Catalog, Receiving, and Sales domains, SEFAZ NF-e XML integration, plus Electron desktop POS with native `C/C++` FFI for TEF/Pinpad.
+- **Fisiocentro Ecosystem (INPI `BR512026009687-1`):** Cross-platform clinical mobile platform (`React Native`, `Expo`, `TypeScript`), TISS/ANS XML billing with `BouncyCastle` digital signatures, and Python RPA automation suite integrated with SoulMV and healthcare portals.
+- **Olivex Desk & Telemetry:** Native `macOS` and `iOS` operational command center (`SwiftUI`, `AppKit`, `Swift Charts`) for real-time SLA incident management and SSH-tunneled server/database observability.
+
+<details>
+<summary><b>Education &amp; Certifications</b></summary>
+<br>
+
+- **B.Sc. in Computer Science** — UDF Centro Universitário, Brasília, DF (2024 – Dec 2027, 6th semester)
+- **INPI Software Registration:** *Sistema Fisiocentro de Informação (SFI) V01.01.9* (`BR512026009687-1`, granted Nov 2026)
+- **Oracle Next Education (ONE G8) / Alura:** Programming (70h, 2025) &amp; OOP with Python (25h, 2025)
+- **Cisco Networking Academy:** Endpoint Security, Intro to Cybersecurity, Networking Basics, Python Essentials 1 (2024)
+- **Alura &amp; Google:** AI Immersion (2024) &bull; **Fundação Bradesco:** Python Track (68h, 2024)
+
+</details>
 
 ---
 

@@ -13,8 +13,11 @@
   <a href="https://oliveira028.github.io">
     <img src="https://img.shields.io/badge/Portfolio-oliveira028.github.io-718FE9?style=for-the-badge" alt="Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-paulo-paiva-6941242a9/">
+    <img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Paulo-4169E1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:contato@olivex.net.br">
-    <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-4169E1?style=for-the-badge" alt="Olivex Contact" />
+    <img src="https://img.shields.io/badge/Olivex-contato%40olivex.net.br-718FE9?style=for-the-badge" alt="Olivex Contact" />
   </a>
 </p>
 
@@ -47,6 +50,20 @@ I design and build end-to-end systems — from web, mobile, and native desktop a
 | [**EstruturasDeDados**](https://github.com/OLIVEIRA028/EstruturasDeDados) | Implementations of linked lists, ordered lists, stacks, queues, memory allocation, and algorithmic problem solving. | `Python` |
 
 </details>
+
+---
+
+## Olivex
+
+<p>
+  <img src="assets/olivex-logo.svg" alt="Olivex Logo" height="54" />
+</p>
+
+**Olivex** is the software engineering company I founded to build mission-critical systems for healthcare, clinical operations, and enterprise commerce.
+
+- **Matsuflora ERP:** Modular monolith ERP (`Java 21`, `Spring Boot 3.3`, `React 19`, `TypeScript`, `Keycloak`, `Docker`) with isolated Catalog, Receiving, and Sales domains plus desktop POS integration.
+- **Fisiocentro Ecosystem:** Cross-platform clinical mobile platform (`React Native`, `Expo`, `TypeScript`) integrated with a Python RPA suite for healthcare authorizations, document dispatch, and billing workflows.
+- **Olivex Desk & Telemetry:** Native `macOS` and `iOS` operational command center (`SwiftUI`, `AppKit`, `Swift Charts`) for real-time SLA incident management and server/database observability.
 
 ---
 
